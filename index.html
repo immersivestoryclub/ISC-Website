@@ -1,0 +1,497 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Immersive Story Club</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Gloock&amp;family=Work+Sans:wght@400;500;700&amp;family=Reenie+Beanie&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div style="position: relative; isolation: isolate; background: #48102D; color: #FFF0E6; font-family: 'Work Sans', system-ui, sans-serif; font-size: 17px; line-height: 1.6; overflow: hidden">
+<div class="tx txa" aria-hidden="true"></div>
+<div class="tx txb" aria-hidden="true"></div>
+
+<svg aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; opacity: 0.16; mix-blend-mode: overlay; z-index: 5"><filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" stitchTiles="stitch"></feTurbulence><feColorMatrix values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.9 0"></feColorMatrix></filter><rect width="100%" height="100%" filter="url(#grain)"></rect></svg>
+
+<section style="position: relative; min-height: 780px; overflow: hidden">
+<div class="room" id="room" style="position: relative; min-height: 780px; display: flex; flex-direction: column">
+<nav style="max-width: 1240px; width: 100%; margin: 0 auto; box-sizing: border-box; padding: 28px max(5vw, 20px); display: flex; flex-wrap: wrap; gap: 16px 32px; align-items: center; justify-content: space-between">
+<a href="#top" style="display: block; line-height: 0"><img src="assets/logo/isc-logo-cream.png" alt="Immersive Story Club" style="display: block; width: 128px; height: auto"></a>
+<div style="display: flex; flex-wrap: wrap; gap: 8px 28px; font-size: 15px; font-weight: 500">
+<a href="#doors" style="color: #FFF0E6; text-decoration: none">Come</a>
+<a href="#doors" style="color: #FFF0E6; text-decoration: none">Host</a>
+<a href="#doors" style="color: #FFF0E6; text-decoration: none">Pilot</a>
+<a href="#doors" style="color: #FFF0E6; text-decoration: none">Support</a>
+<a href="#research" style="color: #FFF0E6; text-decoration: none">Research</a>
+<a href="https://immersivestoryclub.substack.com" style="color: #F08A5D; text-decoration: none">Field notes</a>
+</div>
+</nav>
+<div style="flex: 1; max-width: 1240px; width: 100%; margin: 0 auto; box-sizing: border-box; padding: 40px max(5vw, 20px) 72px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 56px; align-items: center">
+<div style="display: flex; flex-direction: column; gap: 26px">
+<div style="font-size: 13px; font-weight: 700; letter-spacing: 0.14em; color: #F08A5D">A FRAMEWORK FOR IMMERSIVE STORIES · SAN FRANCISCO AND BEYOND</div>
+<h1 style="margin: 0; font-family: Gloock, Georgia, serif; font-weight: 400; font-size: clamp(42px, 5.4vw, 72px); line-height: 1.02; text-wrap: balance">From inside a story <span style="color: #F08A5D">into the room with others.</span></h1>
+<p style="margin: 0; max-width: 34em; font-size: 19px; color: #FFF0E6">We use immersive stories to share perspectives. One short film, a circle of people, something to make with your hands, and time to talk. We bring a decade of independent VR stories out of festival archives and into bookstores, libraries, museums and living rooms.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 14px; align-items: center">
+<a class="btn" href="#doors" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 26px; background: #F08A5D; color: #48102D; font-weight: 700; text-decoration: none; border-radius: 999px; transition: transform .25s">Find your way in</a>
+<button id="putOn" hidden style="min-height: 48px; padding: 0 18px; background: transparent; border: 0; color: #FFF0E6; font: inherit; font-size: 15px; text-decoration: underline; text-underline-offset: 4px; cursor: pointer">Put the headset back on</button>
+</div>
+</div>
+<div style="position: relative; min-height: 590px">
+<div style="position: absolute; left: 4%; top: 0; width: 62%; padding: 14px 14px 46px; background: #F7F3EC; transform: rotate(-3deg); box-shadow: 0 18px 40px rgba(20,3,10,.45)">
+<img src="assets/photos/grayarea-headset-plum.jpg" alt="A participant laughing inside a VR headset at Gray Area, a facilitator standing beside her" style="display: block; width: 100%; height: 250px; object-fit: cover; object-position: center center; opacity: .82">
+<div style="position: absolute; bottom: 10px; left: 18px; font-family: 'Reenie Beanie', cursive; font-size: 26px; color: #48102D; line-height: 1">helping someone in</div>
+<div style="position: absolute; top: -14px; left: 38%; width: 96px; height: 28px; background: rgba(240,138,93,.55); transform: rotate(4deg)"></div>
+</div>
+<div style="position: absolute; right: 2%; top: 318px; width: 50%; padding: 12px 12px 42px; background: #FFF0E6; transform: rotate(4deg); box-shadow: 0 18px 40px rgba(20,3,10,.45)">
+<img src="assets/photos/grayarea-stamp-carving-orange.jpg" alt="Hands carving a rubber stamp at the craft table, with markers, ink rollers and tea" style="display: block; width: 100%; height: 190px; object-fit: cover; opacity: .82">
+<div style="position: absolute; bottom: 8px; left: 16px; font-family: 'Reenie Beanie', cursive; font-size: 24px; color: #48102D; line-height: 1">stamp carving, Gray Area</div>
+<div style="position: absolute; top: -12px; right: 20%; width: 80px; height: 26px; background: rgba(139,60,110,.45); transform: rotate(-6deg)"></div>
+</div>
+<div style="position: absolute; left: 0; bottom: 0; font-family: 'Reenie Beanie', cursive; font-size: 26px; line-height: 1.05; color: #F08A5D; transform: rotate(-4deg)">one film · a circle ·<br>something to make ·<br>time to talk</div>
+</div>
+</div>
+</div>
+
+<div class="hs" id="hs" style="position: absolute; inset: 0; z-index: 4; isolation: isolate; background: #22060F; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 30px; padding: 40px 20px; box-sizing: border-box">
+<div class="tx txa" aria-hidden="true"></div>
+<div class="tx txb" aria-hidden="true"></div>
+<img src="assets/logo/isc-logo-cream.png" alt="Immersive Story Club" style="display: block; width: clamp(150px, 15vw, 220px); height: auto">
+<svg width="0" height="0" aria-hidden="true" style="position: absolute"><filter id="paint" x="-25%" y="-25%" width="150%" height="150%"><feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="3" seed="7" result="n"></feTurbulence><feDisplacementMap in="SourceGraphic" in2="n" scale="34" xChannelSelector="R" yChannelSelector="G"></feDisplacementMap><feGaussianBlur stdDeviation="1.4"></feGaussianBlur></filter><filter id="smoke" x="-30%" y="-30%" width="160%" height="160%"><feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="2" seed="3" result="t"></feTurbulence><feDisplacementMap in="SourceGraphic" in2="t" scale="11" xChannelSelector="R" yChannelSelector="G" result="d"></feDisplacementMap><feGaussianBlur in="d" stdDeviation="7" result="haze"></feGaussianBlur><feGaussianBlur in="d" stdDeviation="1.3" result="core"></feGaussianBlur><feMerge><feMergeNode in="haze"></feMergeNode><feMergeNode in="core"></feMergeNode></feMerge></filter></svg>
+<div style="display: flex; gap: 18px; padding: 26px 30px; border-radius: 160px 160px 120px 120px; background: #2c0a19; box-shadow: inset 0 0 0 10px #3b1428, inset 0 0 60px rgba(0,0,0,.7), 0 30px 80px rgba(0,0,0,.6); max-width: 100%; box-sizing: border-box">
+
+<div style="display: flex; flex-direction: column; align-items: center; gap: 10px">
+<div style="position: relative; width: clamp(130px, 22vw, 290px); aspect-ratio: 1.12; border-radius: 48% 48% 42% 42% / 52% 52% 44% 44%; overflow: hidden; background: #5e1d40">
+
+<svg viewBox="0 0 300 270" preserveAspectRatio="xMidYMid slice" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%"><g transform="translate(132 236) scale(1.7)"><path d="M-90 30 L-70 6 L-48 -12 L-22 -24 L4 -28 L30 -22 L56 -10 L80 8 L96 30 Z" fill="#8B3C6E"></path></g><g transform="translate(202 118) rotate(-8)"><path transform="translate(3 4)" d="M-50 0 L-48 -14 L-40 -30 L-26 -44 L-8 -50 L10 -49 L28 -42 L41 -29 L49 -12 L51 0 L38 2 L24 -1 L12 3 L-2 0 L-16 4 L-30 1 L-42 3 Z" fill="rgba(20,3,10,.35)"></path><path d="M-50 0 L-48 -14 L-40 -30 L-26 -44 L-8 -50 L10 -49 L28 -42 L41 -29 L49 -12 L51 0 L38 2 L24 -1 L12 3 L-2 0 L-16 4 L-30 1 L-42 3 Z" fill="#F08A5D"></path></g><g transform="translate(118 170) rotate(-6)"><path transform="translate(3 4)" d="M-70 -10 L-40 -13 L-12 -9 L18 -14 L46 -10 L72 -12 L70 8 L44 11 L16 7 L-14 12 L-42 8 L-71 10 Z" fill="rgba(20,3,10,.3)"></path><path d="M-70 -10 L-40 -13 L-12 -9 L18 -14 L46 -10 L72 -12 L70 8 L44 11 L16 7 L-14 12 L-42 8 L-71 10 Z" fill="#FFF0E6" opacity=".9"></path></g><g transform="translate(88 186)"><path d="M-24 30 L-6 -34 L4 -30 L26 30 Z" fill="#48102D"></path></g><g transform="translate(232 196) rotate(14)"><path d="M-16 -14 L14 -17 L17 12 L-13 16 Z" fill="#F7F3EC"></path></g><g transform="translate(70 88)"><path d="M0 -12 L9 -8 L12 1 L8 10 L-1 12 L-10 8 L-12 -2 L-7 -10 Z" fill="#F08A5D" opacity=".8"></path></g></svg>
+
+
+<div class="paint" style="position: absolute; inset: -20%">
+<div class="pb p1" style="position: absolute; left: 4%; top: 8%; width: 72%; height: 66%; background: #8B3C6E; opacity: .42"></div>
+<div class="pb p4" style="position: absolute; left: 42%; top: 2%; width: 52%; height: 50%; background: #48102D; opacity: .34"></div>
+<div class="pb p2" style="position: absolute; left: 32%; top: 34%; width: 60%; height: 54%; background: #F08A5D; opacity: .36"></div>
+<div class="pb p3" style="position: absolute; left: 12%; top: 46%; width: 54%; height: 44%; background: #FFF0E6; opacity: .22"></div>
+</div>
+
+<svg viewBox="0 0 300 270" preserveAspectRatio="xMidYMid slice" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%"><g filter="url(#smoke)" fill="#14030a">
+<g class="drift dr" style="animation-duration: 16s"><g class="bob"><g transform="translate(0 246) scale(1.15)"><path d="M0 -120 C8 -120 12 -113 11 -106 C10 -101 7 -98 8 -95 L10 -93 C14 -90 15 -84 14 -78 L22 -96 C24 -100 28 -99 27 -95 L18 -70 C17 -66 15 -62 15 -58 C24 -40 38 -14 44 0 L-30 0 C-24 -16 -14 -40 -8 -58 C-9 -66 -10 -74 -8 -82 C-14 -86 -24 -84 -34 -78 C-37 -76 -39 -80 -36 -82 C-26 -90 -14 -94 -6 -94 C-8 -98 -10 -102 -10 -107 C-10 -115 -6 -120 0 -120 Z"></path></g></g></g>
+<g class="drift dl" style="animation-duration: 22s; animation-delay: -8s"><g class="bob"><g transform="translate(0 238) scale(-.9 .9)"><path d="M-6 -122 L14 -122 L14 -116 L20 -115 L20 -112 L-12 -112 L-12 -115 L-6 -116 Z M-4 -111 C4 -111 9 -106 8 -99 C8 -96 6 -94 6 -92 C14 -88 18 -80 18 -70 L26 -56 C28 -53 25 -51 23 -53 L14 -64 C14 -50 16 -36 20 -24 L26 0 L18 0 L8 -26 L2 -26 L-6 0 L-14 0 L-8 -30 C-12 -46 -14 -62 -12 -78 C-12 -86 -8 -90 -6 -93 C-10 -96 -12 -100 -12 -104 C-12 -108 -9 -111 -4 -111 Z"></path></g></g></g>
+<g class="drift dr" style="animation-duration: 12s; animation-delay: -4s"><g class="bob"><g transform="translate(0 234) scale(.72)"><path d="M0 -86 C6 -86 9 -81 8 -76 C8 -73 6 -71 6 -69 C10 -67 12 -62 12 -57 L26 -64 C29 -65 30 -61 28 -60 L12 -50 C12 -42 14 -34 20 -26 L30 -12 L32 0 L25 0 L22 -10 L10 -24 L2 -12 L-6 0 L-13 0 L-4 -20 L-2 -36 C-6 -44 -8 -52 -8 -58 L-22 -50 C-25 -48 -27 -52 -24 -54 L-8 -64 C-6 -68 -6 -70 -7 -72 C-30 -74 -50 -66 -62 -72 C-48 -64 -26 -68 -8 -66 C-9 -70 -9 -74 -8 -78 C-7 -83 -4 -86 0 -86 Z"></path></g></g></g>
+</g></svg>
+
+
+<div style="position: absolute; inset: 0; box-shadow: inset 0 0 44px 16px rgba(20,3,10,.85); border-radius: inherit"></div>
+</div>
+<div style="font-family: 'Reenie Beanie', cursive; font-size: 24px; line-height: 1; color: #c98aa9">what I saw</div>
+</div>
+
+<div style="display: flex; flex-direction: column; align-items: center; gap: 10px">
+<div style="position: relative; width: clamp(130px, 22vw, 290px); aspect-ratio: 1.12; border-radius: 48% 48% 42% 42% / 52% 52% 44% 44%; overflow: hidden; background: #5e1d40">
+
+
+<svg viewBox="0 0 300 270" preserveAspectRatio="xMidYMid slice" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%"><g transform="translate(172 226) scale(1.55) rotate(7)"><path d="M-90 30 L-70 6 L-48 -12 L-22 -24 L4 -28 L30 -22 L56 -10 L80 8 L96 30 Z" fill="#8B3C6E"></path></g><g transform="translate(92 104) rotate(14) scale(.85)"><path transform="translate(3 4)" d="M-50 0 L-48 -14 L-40 -30 L-26 -44 L-8 -50 L10 -49 L28 -42 L41 -29 L49 -12 L51 0 L38 2 L24 -1 L12 3 L-2 0 L-16 4 L-30 1 L-42 3 Z" fill="rgba(20,3,10,.35)"></path><path d="M-50 0 L-48 -14 L-40 -30 L-26 -44 L-8 -50 L10 -49 L28 -42 L41 -29 L49 -12 L51 0 L38 2 L24 -1 L12 3 L-2 0 L-16 4 L-30 1 L-42 3 Z" fill="#F08A5D"></path></g><g transform="translate(184 150) rotate(10)"><path transform="translate(3 4)" d="M-70 -10 L-40 -13 L-12 -9 L18 -14 L46 -10 L72 -12 L70 8 L44 11 L16 7 L-14 12 L-42 8 L-71 10 Z" fill="rgba(20,3,10,.3)"></path><path d="M-70 -10 L-40 -13 L-12 -9 L18 -14 L46 -10 L72 -12 L70 8 L44 11 L16 7 L-14 12 L-42 8 L-71 10 Z" fill="#FFF0E6" opacity=".9"></path></g><g transform="translate(218 180) scale(.8) rotate(-10)"><path d="M-24 30 L-6 -34 L4 -30 L26 30 Z" fill="#48102D"></path></g><g transform="translate(70 196) rotate(-22)"><path d="M-16 -14 L14 -17 L17 12 L-13 16 Z" fill="#F7F3EC"></path></g><g transform="translate(242 78)"><path d="M0 -12 L9 -8 L12 1 L8 10 L-1 12 L-10 8 L-12 -2 L-7 -10 Z" fill="#F08A5D" opacity=".8"></path></g></svg>
+
+<div class="paint pr" style="position: absolute; inset: -20%">
+<div class="pb p1" style="position: absolute; left: 4%; top: 8%; width: 72%; height: 66%; background: #8B3C6E; opacity: .42"></div>
+<div class="pb p4" style="position: absolute; left: 42%; top: 2%; width: 52%; height: 50%; background: #48102D; opacity: .34"></div>
+<div class="pb p2" style="position: absolute; left: 32%; top: 34%; width: 60%; height: 54%; background: #F08A5D; opacity: .36"></div>
+<div class="pb p3" style="position: absolute; left: 12%; top: 46%; width: 54%; height: 44%; background: #FFF0E6; opacity: .22"></div>
+</div>
+
+
+<svg viewBox="0 0 300 270" preserveAspectRatio="xMidYMid slice" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%"><g filter="url(#smoke)" fill="#14030a">
+<g class="drift dr" style="animation-duration: 18s; animation-delay: -3s"><g class="bob"><g transform="translate(0 250) scale(1.2)"><path d="M-6 -122 L14 -122 L14 -116 L20 -115 L20 -112 L-12 -112 L-12 -115 L-6 -116 Z M-4 -111 C4 -111 9 -106 8 -99 C8 -96 6 -94 6 -92 C14 -88 18 -80 18 -70 L26 -56 C28 -53 25 -51 23 -53 L14 -64 C14 -50 16 -36 20 -24 L26 0 L18 0 L8 -26 L2 -26 L-6 0 L-14 0 L-8 -30 C-12 -46 -14 -62 -12 -78 C-12 -86 -8 -90 -6 -93 C-10 -96 -12 -100 -12 -104 C-12 -108 -9 -111 -4 -111 Z"></path></g></g></g>
+<g class="drift dl" style="animation-duration: 24s; animation-delay: -12s"><g class="bob"><g transform="translate(0 236) scale(-.85 .85)"><path d="M0 -120 C8 -120 12 -113 11 -106 C10 -101 7 -98 8 -95 L10 -93 C14 -90 15 -84 14 -78 L22 -96 C24 -100 28 -99 27 -95 L18 -70 C17 -66 15 -62 15 -58 C24 -40 38 -14 44 0 L-30 0 C-24 -16 -14 -40 -8 -58 C-9 -66 -10 -74 -8 -82 C-14 -86 -24 -84 -34 -78 C-37 -76 -39 -80 -36 -82 C-26 -90 -14 -94 -6 -94 C-8 -98 -10 -102 -10 -107 C-10 -115 -6 -120 0 -120 Z"></path></g></g></g>
+<g class="drift dl" style="animation-duration: 13s; animation-delay: -9s"><g class="bob"><g transform="translate(0 232) scale(-.75 .75)"><path d="M0 -86 C6 -86 9 -81 8 -76 C8 -73 6 -71 6 -69 C10 -67 12 -62 12 -57 L26 -64 C29 -65 30 -61 28 -60 L12 -50 C12 -42 14 -34 20 -26 L30 -12 L32 0 L25 0 L22 -10 L10 -24 L2 -12 L-6 0 L-13 0 L-4 -20 L-2 -36 C-6 -44 -8 -52 -8 -58 L-22 -50 C-25 -48 -27 -52 -24 -54 L-8 -64 C-6 -68 -6 -70 -7 -72 C-30 -74 -50 -66 -62 -72 C-48 -64 -26 -68 -8 -66 C-9 -70 -9 -74 -8 -78 C-7 -83 -4 -86 0 -86 Z"></path></g></g></g>
+</g></svg>
+
+<div style="position: absolute; inset: 0; box-shadow: inset 0 0 44px 16px rgba(20,3,10,.85); border-radius: inherit"></div>
+</div>
+<div style="font-family: 'Reenie Beanie', cursive; font-size: 24px; line-height: 1; color: #c98aa9">what you saw</div>
+</div>
+
+</div>
+<p style="margin: 0; font-family: Gloock, Georgia, serif; font-size: clamp(22px, 2.6vw, 32px); text-align: center; line-height: 1.2">Same story, different eyes. <span style="color: #F08A5D">That's where the conversation starts.</span></p>
+<button class="btn" id="lift" style="display: inline-flex; align-items: center; gap: 12px; min-height: 52px; padding: 0 28px; background: #FFF0E6; color: #48102D; border: 0; border-radius: 999px; font: inherit; font-weight: 700; font-size: 16px; cursor: pointer; transition: transform .25s"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5"></path><path d="M5 12l7-7 7 7"></path></svg>Lift the headset</button>
+<div style="font-family: 'Reenie Beanie', cursive; font-size: 24px; color: #c98aa9; transform: rotate(-2deg)">the clunk is part of it</div>
+</div>
+</section>
+
+<svg viewBox="0 0 1440 28" preserveAspectRatio="none" aria-hidden="true" style="display: block; width: 100%; height: 28px; margin-bottom: -1px"><path d="M0 28V14l38 6 52-9 41 7 63-11 47 9 58-6 44 8 71-10 39 7 66-8 52 10 48-7 61 6 44-9 57 8 49-5 68 9 41-8 63 7 52-10 45 8 59-6 47 9 64-8 50 6 47-4v16z" fill="#F7F3EC"></path></svg>
+<section style="background: #F7F3EC; color: #48102D">
+<div style="max-width: 1240px; margin: 0 auto; padding: 72px max(5vw, 20px) 88px; display: flex; flex-direction: column; gap: 48px">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr)); gap: 24px 56px; align-items: end">
+<h2 style="margin: 0; font-family: Gloock, Georgia, serif; font-weight: 400; font-size: clamp(34px, 4vw, 52px); line-height: 1.05">Every room is different. <span style="color: #8B3C6E">The care travels.</span></h2>
+<p style="margin: 0; max-width: 34em">Some gatherings are a circle of ten. Some are drop-in exhibitions, like a museum atrium afternoon where almost 100 people came through. What carries from room to room isn't a fixed format. It's an ethos (care, honesty about the tech, making and talking) and creative problem solving: reading each space, its people and the film, and designing what fits. That thinking is what we're learning to share.</p>
+</div>
+<div style="font-family: 'Reenie Beanie', cursive; font-size: 30px; line-height: 1; color: #8B3C6E; margin-bottom: -24px">one way it can go, from our circles</div>
+<div style="position: relative; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr)); gap: 28px">
+<div style="display: flex; flex-direction: column; gap: 10px; padding-top: 18px; border-top: 2px dashed #8B3C6E">
+<div style="font-family: Gloock, Georgia, serif; font-size: 28px; line-height: 1">Arrive</div>
+<p style="margin: 0; font-size: 15px">A seat, your name, a hot drink. We open by admitting the tech is a little strange, so we can be honest about it.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px; padding-top: 18px; border-top: 2px dashed #8B3C6E">
+<div style="font-family: Gloock, Georgia, serif; font-size: 28px; line-height: 1">Witness</div>
+<p style="margin: 0; font-size: 15px">Pair up: one headset for two. One person steps into the story; the other watches over them, phone away.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px; padding-top: 18px; border-top: 2px dashed #8B3C6E">
+<div style="font-family: Gloock, Georgia, serif; font-size: 28px; line-height: 1">Return</div>
+<p style="margin: 0; font-size: 15px">Swap. Wipe down the headset, help your partner in, and write down the moment that stayed with you.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px; padding-top: 18px; border-top: 2px dashed #8B3C6E">
+<div style="font-family: Gloock, Georgia, serif; font-size: 28px; line-height: 1">Make</div>
+<p style="margin: 0; font-size: 15px">Hands busy: a paper crane, a carved stamp, a collage, a line left on the prose wall.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px; padding-top: 18px; border-top: 2px solid #F08A5D">
+<div style="font-family: Gloock, Georgia, serif; font-size: 28px; line-height: 1; color: #8B3C6E">Circle</div>
+<p style="margin: 0; font-size: 15px">The whole room talks. Leave as much time as you can. There is never enough.</p>
+</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<div style="padding: 10px 18px; background: #48102D; color: #FFF0E6; border-radius: 999px; font-size: 15px">Circles of 5 to 15, exhibitions of 100 and more</div>
+<div style="padding: 10px 18px; background: #48102D; color: #FFF0E6; border-radius: 999px; font-size: 15px">One film, 7 to 23 minutes</div>
+<div style="padding: 10px 18px; background: #48102D; color: #FFF0E6; border-radius: 999px; font-size: 15px">From 30-minute lightning talks to 3-hour workshops</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 14px 24px; align-items: baseline; padding: 22px 24px; border: 2px dashed #8B3C6E; border-radius: 16px">
+<div style="font-family: 'Reenie Beanie', cursive; font-size: 30px; line-height: 1; color: #8B3C6E">about the headsets</div>
+<p style="margin: 0; flex: 1 1 420px; max-width: 46em">The gadgets keep changing. We don't chase the newest one. We work with what already exists, often headsets sitting unused on a shelf, and find what's needed to make the gathering possible, meaningful, and localized.</p>
+</div>
+</div>
+</section>
+<svg viewBox="0 0 1440 28" preserveAspectRatio="none" aria-hidden="true" style="display: block; width: 100%; height: 28px; margin-top: -1px; transform: scaleY(-1)"><path d="M0 28V14l38 6 52-9 41 7 63-11 47 9 58-6 44 8 71-10 39 7 66-8 52 10 48-7 61 6 44-9 57 8 49-5 68 9 41-8 63 7 52-10 45 8 59-6 47 9 64-8 50 6 47-4v16z" fill="#F7F3EC"></path></svg>
+
+<section style="max-width: 1240px; margin: 0 auto; padding: 88px max(5vw, 20px); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr)); gap: 48px 72px">
+<div style="display: flex; flex-direction: column; gap: 22px">
+<h2 style="margin: 0; font-family: Gloock, Georgia, serif; font-weight: 400; font-size: clamp(34px, 4vw, 52px); line-height: 1.05">Built for connection, <span style="color: #F08A5D">not attention.</span></h2>
+<p style="margin: 0; max-width: 30em">Most media is designed to keep you scrolling. Each choice we make in the room tries to do the opposite.</p>
+<div style="font-family: 'Reenie Beanie', cursive; font-size: 28px; color: #F08A5D; transform: rotate(-2deg); margin-top: 8px">after the Design Justice principles</div>
+</div>
+<div style="display: flex; flex-direction: column">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(180px, 100%), 1fr)); gap: 4px 24px; padding: 18px 0; border-bottom: 1px solid rgba(255,240,230,.22)"><div style="color: #c98aa9; text-decoration: line-through 2px #F08A5D">Infinite scroll</div><div style="font-family: Gloock, Georgia, serif; font-size: 22px; line-height: 1.2">A finite experience, then a conversation</div></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(180px, 100%), 1fr)); gap: 4px 24px; padding: 18px 0; border-bottom: 1px solid rgba(255,240,230,.22)"><div style="color: #c98aa9; text-decoration: line-through 2px #F08A5D">An isolated bubble</div><div style="font-family: Gloock, Georgia, serif; font-size: 22px; line-height: 1.2">Shared, in person, face to face</div></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(180px, 100%), 1fr)); gap: 4px 24px; padding: 18px 0; border-bottom: 1px solid rgba(255,240,230,.22)"><div style="color: #c98aa9; text-decoration: line-through 2px #F08A5D">Algorithmic curation</div><div style="font-family: Gloock, Georgia, serif; font-size: 22px; line-height: 1.2">The group's requests shape the program</div></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(180px, 100%), 1fr)); gap: 4px 24px; padding: 18px 0; border-bottom: 1px solid rgba(255,240,230,.22)"><div style="color: #c98aa9; text-decoration: line-through 2px #F08A5D">Data extraction</div><div style="font-family: Gloock, Georgia, serif; font-size: 22px; line-height: 1.2">Counts and reflections, nothing intimate</div></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(180px, 100%), 1fr)); gap: 4px 24px; padding: 18px 0; border-bottom: 1px solid rgba(255,240,230,.22)"><div style="color: #c98aa9; text-decoration: line-through 2px #F08A5D">Exposure instead of pay</div><div style="font-family: Gloock, Georgia, serif; font-size: 22px; line-height: 1.2">Paid artists, a second life for their work</div></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(180px, 100%), 1fr)); gap: 4px 24px; padding: 18px 0"><div style="color: #c98aa9; text-decoration: line-through 2px #F08A5D">Growth at any cost</div><div style="font-family: Gloock, Georgia, serif; font-size: 22px; line-height: 1.2">Growth room by room, led by locals</div></div>
+</div>
+</section>
+
+<section id="doors" style="position: relative; isolation: isolate; overflow: hidden; background: rgba(34,6,15,.78); padding: 96px max(5vw, 20px)">
+<div class="tx txd" aria-hidden="true"></div>
+<div style="max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: 44px">
+<div style="display: flex; flex-direction: column; gap: 14px; align-items: center; text-align: center">
+<h2 style="margin: 0; font-family: Gloock, Georgia, serif; font-weight: 400; font-size: clamp(38px, 4.6vw, 60px); line-height: 1.02">Four ways <span style="color: #F08A5D">in.</span></h2>
+<p style="margin: 0; max-width: 32em; color: #FFF0E6">Peel one back. Each layer opens onto a different way to be part of the club.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(230px, 100%), 1fr)); gap: 44px 40px; padding: 0 24px 24px 0">
+<button class="door" data-door="come" aria-expanded="false" style="position: relative; min-height: 250px; padding: 30px 26px 26px; border: 0; border-radius: 16px; background: #48102D; color: inherit; font: inherit; text-align: left; cursor: pointer; display: flex; flex-direction: column; justify-content: flex-end; gap: 8px">
+<span aria-hidden="true" style="position: absolute; top: 0; right: 0; width: 46px; height: 46px; border-radius: 0 16px 0 0; background: linear-gradient(225deg, #22060F 50%, #FFF0E6 50%)"></span>
+<span style="font-size: 12px; font-weight: 700; letter-spacing: .14em; opacity: .8">FOR ANYONE</span>
+<span style="font-family: Gloock, Georgia, serif; font-size: 44px; line-height: 1">Come</span>
+<span style="font-size: 16px">Sit in the circle</span>
+</button>
+<button class="door" data-door="host" aria-expanded="false" style="position: relative; min-height: 250px; padding: 30px 26px 26px; border: 0; border-radius: 16px; background: #48102D; color: inherit; font: inherit; text-align: left; cursor: pointer; display: flex; flex-direction: column; justify-content: flex-end; gap: 8px">
+<span aria-hidden="true" style="position: absolute; top: 0; right: 0; width: 46px; height: 46px; border-radius: 0 16px 0 0; background: linear-gradient(225deg, #22060F 50%, #FFF0E6 50%)"></span>
+<span style="font-size: 12px; font-weight: 700; letter-spacing: .14em; opacity: .8">FOR VENUES</span>
+<span style="font-family: Gloock, Georgia, serif; font-size: 44px; line-height: 1">Host</span>
+<span style="font-size: 16px">Bring the club to your space</span>
+</button>
+<button class="door" data-door="pilot" aria-expanded="false" style="position: relative; min-height: 250px; padding: 30px 26px 26px; border: 0; border-radius: 16px; background: #48102D; color: inherit; font: inherit; text-align: left; cursor: pointer; display: flex; flex-direction: column; justify-content: flex-end; gap: 8px">
+<span aria-hidden="true" style="position: absolute; top: 0; right: 0; width: 46px; height: 46px; border-radius: 0 16px 0 0; background: linear-gradient(225deg, #22060F 50%, #FFF0E6 50%)"></span>
+<span style="font-size: 12px; font-weight: 700; letter-spacing: .14em; opacity: .8">FOR ARTISTS</span>
+<span style="font-family: Gloock, Georgia, serif; font-size: 44px; line-height: 1">Pilot</span>
+<span style="font-size: 16px">Find out how your work lands with people</span>
+</button>
+<button class="door" data-door="support" aria-expanded="false" style="position: relative; min-height: 250px; padding: 30px 26px 26px; border: 0; border-radius: 16px; background: #48102D; color: inherit; font: inherit; text-align: left; cursor: pointer; display: flex; flex-direction: column; justify-content: flex-end; gap: 8px">
+<span aria-hidden="true" style="position: absolute; top: 0; right: 0; width: 46px; height: 46px; border-radius: 0 16px 0 0; background: linear-gradient(225deg, #22060F 50%, #FFF0E6 50%)"></span>
+<span style="font-size: 12px; font-weight: 700; letter-spacing: .14em; opacity: .8">FOR FUNDERS AND PARTNERS</span>
+<span style="font-family: Gloock, Georgia, serif; font-size: 44px; line-height: 1">Support</span>
+<span style="font-size: 16px">Pay for the people who hold the room</span>
+</button>
+</div>
+
+<div id="noDoor">
+<div style="text-align: center; font-family: 'Reenie Beanie', cursive; font-size: 30px; color: #c98aa9">go on, open one</div>
+</div>
+
+<div data-panel="come" hidden>
+<div class="iris" style="background: #FFF0E6; color: #48102D; border-radius: 10px; padding: clamp(28px, 4vw, 56px); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 18px">
+<div style="font-size: 13px; font-weight: 700; letter-spacing: .14em; color: #8B3C6E">COME</div>
+<h3 style="margin: 0; font-family: Gloock, Georgia, serif; font-weight: 400; font-size: 36px; line-height: 1.08">No experience needed. <span style="color: #C2502A">Many people try VR for the first time with us.</span></h3>
+<p style="margin: 0">Gatherings run regularly at Gray Area in San Francisco, where the club was incubated. A satellite group at Howard's Bookstore in Torrington, Connecticut, meets monthly, hosted locally. Between sessions, the club keeps talking on Discord.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a href="https://luma.com/user/XRstoryclub" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; background: #48102D; color: #FFF0E6; border-radius: 999px; font-weight: 700; text-decoration: none">See upcoming gatherings</a>
+<a href="https://discord.gg/Vf5vA4pXS" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border: 2px solid #48102D; color: #48102D; border-radius: 999px; font-weight: 700; text-decoration: none">Join the Discord</a>
+</div>
+</div>
+<figure style="margin: 0; align-self: center; padding: 28px; background: #F7F3EC; transform: rotate(1.5deg); box-shadow: 0 10px 30px rgba(72,16,45,.18)">
+<blockquote style="margin: 0; font-family: Gloock, Georgia, serif; font-size: 24px; line-height: 1.3">“Just simple things like being invited to sit on a comfy sofa, asked my name… really helped to make me feel settled.”</blockquote>
+<figcaption style="margin-top: 14px; font-size: 14px; color: #8B3C6E">Participant at The Big Thing, Wales</figcaption>
+</figure>
+</div>
+</div>
+
+<div data-panel="host" hidden>
+<div class="iris" style="background: #FFF0E6; color: #48102D; border-radius: 10px; padding: clamp(28px, 4vw, 56px); display: flex; flex-direction: column; gap: 36px">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 18px">
+<div style="font-size: 13px; font-weight: 700; letter-spacing: .14em; color: #8B3C6E">HOST</div>
+<h3 style="margin: 0; font-family: Gloock, Georgia, serif; font-weight: 400; font-size: 36px; line-height: 1.08">Libraries, museums, bookstores, arts centres, festivals.</h3>
+<p style="margin: 0">We bring the films, licensed with each artist's consent, plus the facilitation, a format that fits your room, and a craft kit for each film. The partnerships that last have one person on the venue side who wants the program and can hold it.</p>
+<a href="#" style="align-self: flex-start; display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; background: #48102D; color: #FFF0E6; border-radius: 999px; font-weight: 700; text-decoration: none">Bring ISC to your space</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px">
+<div style="font-family: 'Reenie Beanie', cursive; font-size: 30px; color: #8B3C6E; line-height: 1">what a partner needs</div>
+<div style="display: flex; flex-direction: column; gap: 10px; font-size: 16px">
+<div style="display: flex; gap: 12px; padding-bottom: 10px; border-bottom: 1px dashed #c98aa9"><span style="color: #F08A5D; font-weight: 700">✓</span>A staff member with time and interest</div>
+<div style="display: flex; gap: 12px; padding-bottom: 10px; border-bottom: 1px dashed #c98aa9"><span style="color: #F08A5D; font-weight: 700">✓</span>A room that can become a circle, with a making table</div>
+<div style="display: flex; gap: 12px; padding-bottom: 10px; border-bottom: 1px dashed #c98aa9"><span style="color: #F08A5D; font-weight: 700">✓</span>Working wifi. Headsets you have, or we'll help find them</div>
+<div style="display: flex; gap: 12px; padding-bottom: 10px; border-bottom: 1px dashed #c98aa9"><span style="color: #F08A5D; font-weight: 700">✓</span>Clear rules for public use, with waivers when children attend</div>
+<div style="display: flex; gap: 12px"><span style="color: #F08A5D; font-weight: 700">✓</span>Help spreading the word</div>
+</div>
+</div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 20px">
+<div style="padding: 24px; background: #48102D; color: #FFF0E6; border-radius: 10px"><div style="font-family: Gloock, Georgia, serif; font-size: 24px">Witness / Return</div><p style="margin: 8px 0 0; font-size: 15px">Pairs share one headset and care for each other. Our fullest format, for a facilitated room.</p></div>
+<div style="padding: 24px; background: #8B3C6E; color: #FFF0E6; border-radius: 10px"><div style="font-family: Gloock, Georgia, serif; font-size: 24px">View / Circle</div><p style="margin: 8px 0 0; font-size: 15px">Tea on one side, the headset on the other, then a circle. Lighter to run, for hosts without full facilitation.</p></div>
+<div style="padding: 24px; border: 2px solid #48102D; border-radius: 10px"><div style="font-family: Gloock, Georgia, serif; font-size: 24px">A kit per film</div><p style="margin: 8px 0 0; font-size: 15px">Example: <em>Out of Nowhere</em>, a flood-prep workshop with a booklet any host can print.</p></div>
+</div>
+</div>
+</div>
+
+<div data-panel="pilot" hidden>
+<div class="iris" style="background: #FFF0E6; color: #48102D; border-radius: 16px; padding: clamp(28px, 4vw, 56px); display: flex; flex-direction: column; gap: 36px">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 18px">
+<div style="font-size: 13px; font-weight: 700; letter-spacing: .14em; color: #8B3C6E">PILOT · FOR ARTISTS</div>
+<h3 style="margin: 0; font-family: Gloock, Georgia, serif; font-weight: 400; font-size: 36px; line-height: 1.08">Made an immersive story? Let's find the room it belongs in.</h3>
+<p style="margin: 0">Festivals are high-pressure places to be seen. A small gathering gives early or finished work honest feedback and real connections, without that pressure. We help artists pilot their work with people and design how it lands, before, during and after the headset, so a film can move from awareness to impact.</p>
+<a href="#" style="align-self: flex-start; display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; background: #48102D; color: #FFF0E6; border-radius: 999px; font-weight: 700; text-decoration: none">Pilot your work with us</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px">
+<div style="font-family: 'Reenie Beanie', cursive; font-size: 30px; color: #8B3C6E; line-height: 1">what we can do together</div>
+<div style="display: flex; flex-direction: column; gap: 10px; font-size: 16px">
+<div style="display: flex; gap: 12px; padding-bottom: 10px; border-bottom: 1px dashed #c98aa9"><span style="color: #F08A5D; font-weight: 700">✓</span>Pilot screenings with a small group, and notes on what landed</div>
+<div style="display: flex; gap: 12px; padding-bottom: 10px; border-bottom: 1px dashed #c98aa9"><span style="color: #F08A5D; font-weight: 700">✓</span>A communal landing for your film: an opening, a making prompt, a debrief</div>
+<div style="display: flex; gap: 12px; padding-bottom: 10px; border-bottom: 1px dashed #c98aa9"><span style="color: #F08A5D; font-weight: 700">✓</span>A local impact kit that plugs your film into work already happening</div>
+<div style="display: flex; gap: 12px; padding-bottom: 10px; border-bottom: 1px dashed #c98aa9"><span style="color: #F08A5D; font-weight: 700">✓</span>Introductions to nonprofits, healers and practitioners close to your subject</div>
+<div style="display: flex; gap: 12px"><span style="color: #F08A5D; font-weight: 700">✓</span>Fair licensing, always with your consent</div>
+</div>
+</div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 20px">
+<div style="padding: 24px; background: #48102D; color: #FFF0E6; border-radius: 16px"><div style="font-family: Gloock, Georgia, serif; font-size: 24px">Necuhtli</div><p style="margin: 8px 0 0; font-size: 15px">Maria de Jesus Mayo's five-minute film played three times in two days: an ancestors' healing circle, a gathering at Gray Area and a festival in Potrero Park, on about $1,200 for licensing, travel and supplies.</p></div>
+<div style="padding: 24px; background: #8B3C6E; color: #FFF0E6; border-radius: 16px"><div style="font-family: Gloock, Georgia, serif; font-size: 24px">Out of Nowhere</div><p style="margin: 8px 0 0; font-size: 15px">On its own, a film stops at awareness. A printed booklet and a gathering turned this one into a flood-prep workshop for Bay Area residents.</p></div>
+</div>
+</div>
+</div>
+
+<div data-panel="support" hidden>
+<div class="iris" style="background: #FFF0E6; color: #48102D; border-radius: 10px; padding: clamp(28px, 4vw, 56px); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 18px">
+<div style="font-size: 13px; font-weight: 700; letter-spacing: .14em; color: #8B3C6E">SUPPORT</div>
+<h3 style="margin: 0; font-family: Gloock, Georgia, serif; font-weight: 400; font-size: 36px; line-height: 1.08">Headsets are easy to find. Paying for people is the hard part.</h3>
+<p style="margin: 0">Holding a room is skilled, care-based work, and it is what turns a film into a gathering people come back to. ISC is funded by people and organizations who want immersive stories to reach communities without extracting from them.</p>
+<a href="#" style="align-self: flex-start; display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; background: #48102D; color: #FFF0E6; border-radius: 999px; font-weight: 700; text-decoration: none">Talk with us about support</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 14px">
+<div style="padding: 18px 20px; background: #F7F3EC; border-radius: 10px"><strong style="font-family: Gloock, Georgia, serif; font-weight: 400; font-size: 22px">Funders</strong><div style="font-size: 15px">Fund facilitation and the training of new facilitators.</div></div>
+<div style="padding: 18px 20px; background: #F7F3EC; border-radius: 10px"><strong style="font-family: Gloock, Georgia, serif; font-weight: 400; font-size: 22px">Studios and impact teams</strong><div style="font-size: 15px">Commission a local workshop kit that takes your film past awareness and into action.</div></div>
+<div style="padding: 18px 20px; background: #F7F3EC; border-radius: 10px"><strong style="font-family: Gloock, Georgia, serif; font-weight: 400; font-size: 22px">Institutions</strong><div style="font-size: 15px">Lend headsets that sit on a shelf, or host a staff demo day.</div></div>
+<div style="font-size: 14px; color: #8B3C6E">Early support from Agog, which funds social-change work through immersive technology.</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<svg viewBox="0 0 1440 28" preserveAspectRatio="none" aria-hidden="true" style="display: block; width: 100%; height: 28px; margin-bottom: -1px; background: #22060F"><path d="M0 28V14l38 6 52-9 41 7 63-11 47 9 58-6 44 8 71-10 39 7 66-8 52 10 48-7 61 6 44-9 57 8 49-5 68 9 41-8 63 7 52-10 45 8 59-6 47 9 64-8 50 6 47-4v16z" fill="#F7F3EC"></path></svg>
+<section id="learned" style="background: #F7F3EC; color: #48102D">
+<div style="max-width: 1240px; margin: 0 auto; padding: 80px max(5vw, 20px) 96px; display: flex; flex-direction: column; gap: 44px">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr)); gap: 24px 56px; align-items: end">
+<h2 style="margin: 0; font-family: Gloock, Georgia, serif; font-weight: 400; font-size: clamp(34px, 4vw, 52px); line-height: 1.05">What a year of piloting <span style="color: #8B3C6E">taught us.</span></h2>
+<p style="margin: 0; max-width: 34em">From living rooms in New England to a museum atrium, an arts incubator, a festival in the UK, and after-school teen programs. People respond when there's care in the room, something to do with their hands, and time to talk.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr)); gap: 0; border-top: 2px solid #48102D">
+<div style="padding: 24px 20px 24px 0; border-bottom: 1px solid #d8c4bf"><div style="font-family: Gloock, Georgia, serif; font-size: 60px; line-height: 1">13</div><div style="font-size: 15px">gatherings at Gray Area, about 170 visits in total</div></div>
+<div style="padding: 24px 20px 24px 0; border-bottom: 1px solid #d8c4bf"><div style="font-family: Gloock, Georgia, serif; font-size: 60px; line-height: 1; color: #8B3C6E">44%</div><div style="font-size: 15px">of the room were returning people, at our strongest gathering</div></div>
+<div style="padding: 24px 20px 24px 0; border-bottom: 1px solid #d8c4bf"><div style="font-family: Gloock, Georgia, serif; font-size: 60px; line-height: 1">38%</div><div style="font-size: 15px">average return rate at Howard's Bookstore in Torrington</div></div>
+<div style="padding: 24px 20px 24px 0; border-bottom: 1px solid #d8c4bf"><div style="font-family: Gloock, Georgia, serif; font-size: 60px; line-height: 1">18</div><div style="font-size: 15px">independent films screened, all with the artists' consent</div></div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 28px">
+<div style="position: relative; padding: 12px 12px 44px; background: #fff; transform: rotate(-2deg); box-shadow: 0 12px 30px rgba(72,16,45,.18)"><img src="assets/photos/peabody-atrium-plum.jpg" alt="Families sharing VR headsets around café tables in the Peabody Museum atrium" style="display: block; width: 100%; height: 200px; object-fit: cover; opacity: .82"><div style="position: absolute; bottom: 8px; left: 16px; font-family: 'Reenie Beanie', cursive; font-size: 24px">almost 100 people, one Sunday</div><div style="position: absolute; top: -12px; left: 40%; width: 80px; height: 24px; background: rgba(240,138,93,.55); transform: rotate(3deg)"></div></div>
+<div style="position: relative; padding: 12px 12px 44px; background: #fff; transform: rotate(1.5deg); box-shadow: 0 12px 30px rgba(72,16,45,.18)"><img src="assets/photos/howards-ember-orange.jpg" alt="Ember listening to a participant on the couch at Howard's Bookstore while two others watch in headsets" style="display: block; width: 100%; height: 200px; object-fit: cover; opacity: .82"><div style="position: absolute; bottom: 8px; left: 16px; font-family: 'Reenie Beanie', cursive; font-size: 24px">the facilitator sets the tone</div><div style="position: absolute; top: -12px; left: 30%; width: 80px; height: 24px; background: rgba(139,60,110,.4); transform: rotate(-4deg)"></div></div>
+<div style="position: relative; padding: 12px 12px 44px; background: #fff; transform: rotate(-1deg); box-shadow: 0 12px 30px rgba(72,16,45,.18)"><img src="assets/photos/grayarea-artist-circle-plum.jpg" alt="Artist Veronica Graham talking with the circle after Diatribes at Gray Area" style="display: block; width: 100%; height: 200px; object-fit: cover; opacity: .82"><div style="position: absolute; bottom: 8px; left: 16px; font-family: 'Reenie Beanie', cursive; font-size: 24px">the artist in the room, Gray Area</div><div style="position: absolute; top: -12px; left: 45%; width: 80px; height: 24px; background: rgba(240,138,93,.55); transform: rotate(6deg)"></div></div>
+</div>
+<a href="https://immersivestoryclub.substack.com" style="align-self: flex-start; color: #8B3C6E; font-weight: 700">Read the field notes on Substack</a>
+</div>
+</section>
+<svg viewBox="0 0 1440 28" preserveAspectRatio="none" aria-hidden="true" style="display: block; width: 100%; height: 28px; margin-top: -1px; transform: scaleY(-1)"><path d="M0 28V14l38 6 52-9 41 7 63-11 47 9 58-6 44 8 71-10 39 7 66-8 52 10 48-7 61 6 44-9 57 8 49-5 68 9 41-8 63 7 52-10 45 8 59-6 47 9 64-8 50 6 47-4v16z" fill="#F7F3EC"></path></svg>
+
+<section id="research" style="max-width: 1240px; margin: 0 auto; padding: 96px max(5vw, 20px) 32px; display: flex; flex-direction: column; gap: 48px">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr)); gap: 24px 56px; align-items: end">
+<h2 style="margin: 0; font-family: Gloock, Georgia, serif; font-weight: 400; font-size: clamp(34px, 4vw, 52px); line-height: 1.05">The thinking <span style="color: #F08A5D">behind the room.</span></h2>
+<p style="margin: 0; max-width: 34em">ISC is a research-art project. These are the questions we keep asking, the ideas we lean on, and how each one shows up in a gathering. Peel one back and there are more underneath.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 20px">
+<div style="display: flex; flex-direction: column; gap: 12px; padding: 24px; border: 1px solid rgba(255,240,230,.25); border-radius: 16px">
+<svg width="56" height="56" viewBox="0 0 56 56" fill="none" stroke-width="2" aria-hidden="true"><circle cx="28" cy="28" r="26" stroke="#8B3C6E"></circle><circle cx="28" cy="28" r="19" stroke="#8B3C6E"></circle><circle cx="28" cy="28" r="12" stroke="#8B3C6E"></circle><circle cx="28" cy="28" r="5" stroke="#F08A5D" fill="#F08A5D"></circle></svg>
+<div style="font-family: Gloock, Georgia, serif; font-size: 22px; line-height: 1.2">Can immersive stories live in low-barrier, recurring, community formats?</div>
+<div style="font-size: 14px; color: #e3c3cf">How do we define “low-barrier”? Where does community gather, and why?</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px; padding: 24px; border: 1px solid rgba(255,240,230,.25); border-radius: 16px">
+<svg width="56" height="56" viewBox="0 0 56 56" fill="none" stroke-width="2" aria-hidden="true"><circle cx="28" cy="28" r="26" stroke="#8B3C6E"></circle><circle cx="28" cy="28" r="19" stroke="#8B3C6E"></circle><circle cx="28" cy="28" r="12" stroke="#F08A5D" stroke-width="4"></circle><circle cx="28" cy="28" r="5" stroke="#8B3C6E"></circle></svg>
+<div style="font-family: Gloock, Georgia, serif; font-size: 22px; line-height: 1.2">What do facilitation and ritual look like outside institutions?</div>
+<div style="font-size: 14px; color: #e3c3cf">How is facilitation different from docenting? What is ritual, and why build it?</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px; padding: 24px; border: 1px solid rgba(255,240,230,.25); border-radius: 16px">
+<svg width="56" height="56" viewBox="0 0 56 56" fill="none" stroke-width="2" aria-hidden="true"><circle cx="28" cy="28" r="26" stroke="#8B3C6E"></circle><circle cx="28" cy="28" r="19" stroke="#F08A5D" stroke-width="4"></circle><circle cx="28" cy="28" r="12" stroke="#8B3C6E"></circle><circle cx="28" cy="28" r="5" stroke="#8B3C6E"></circle></svg>
+<div style="font-family: Gloock, Georgia, serif; font-size: 22px; line-height: 1.2">What makes people come back?</div>
+<div style="font-size: 14px; color: #e3c3cf">What is the role of trust, and of care? How do you reach people sustainably?</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px; padding: 24px; border: 1px solid rgba(255,240,230,.25); border-radius: 16px">
+<svg width="56" height="56" viewBox="0 0 56 56" fill="none" stroke-width="2" aria-hidden="true"><circle cx="28" cy="28" r="26" stroke="#F08A5D" stroke-width="4"></circle><circle cx="28" cy="28" r="19" stroke="#8B3C6E"></circle><circle cx="28" cy="28" r="12" stroke="#8B3C6E"></circle><circle cx="28" cy="28" r="5" stroke="#8B3C6E"></circle></svg>
+<div style="font-family: Gloock, Georgia, serif; font-size: 22px; line-height: 1.2">How do you build bottom-up, participant-led design?</div>
+<div style="font-size: 14px; color: #e3c3cf">How do you make feedback welcome? How can people take ownership of the program?</div>
+</div>
+</div>
+<div style="display: flex; flex-direction: column">
+<div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: flex-end">
+<span style="font-family: 'Reenie Beanie', cursive; font-size: 28px; color: #F08A5D; margin-right: 12px; line-height: 1">open a drawer</span>
+
+<button class="tab sel" data-drawer="gather" aria-pressed="true" style="min-height: 46px; padding: 10px 18px; border: 0; border-radius: 12px 12px 0 0; background: #5e1d40; color: #FFF0E6; font: inherit; font-size: 15px; font-weight: 500; cursor: pointer">Why gather in person</button>
+
+<button class="tab" data-drawer="room" aria-pressed="false" style="min-height: 46px; padding: 10px 18px; border: 0; border-radius: 12px 12px 0 0; background: #5e1d40; color: #FFF0E6; font: inherit; font-size: 15px; font-weight: 500; cursor: pointer">How the room works</button>
+
+<button class="tab" data-drawer="reach" aria-pressed="false" style="min-height: 46px; padding: 10px 18px; border: 0; border-radius: 12px 12px 0 0; background: #5e1d40; color: #FFF0E6; font: inherit; font-size: 15px; font-weight: 500; cursor: pointer">Who it reaches</button>
+
+<button class="tab" data-drawer="care" aria-pressed="false" style="min-height: 46px; padding: 10px 18px; border: 0; border-radius: 12px 12px 0 0; background: #5e1d40; color: #FFF0E6; font: inherit; font-size: 15px; font-weight: 500; cursor: pointer">Why it needs paying for</button>
+
+<button class="tab" data-drawer="values" aria-pressed="false" style="min-height: 46px; padding: 10px 18px; border: 0; border-radius: 12px 12px 0 0; background: #5e1d40; color: #FFF0E6; font: inherit; font-size: 15px; font-weight: 500; cursor: pointer">What guides us</button>
+
+</div>
+<div id="cards" style="background: #FFF0E6; border-radius: 0 16px 16px 16px; padding: clamp(20px, 3vw, 36px); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 18px">
+<!-- cards rendered by script.js from THEORY -->
+</div>
+</div>
+</section>
+
+<section style="max-width: 1240px; margin: 0 auto; padding: 88px max(5vw, 20px); display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-wrap: wrap; gap: 12px 40px; align-items: baseline; justify-content: space-between">
+<h2 style="margin: 0; font-family: Gloock, Georgia, serif; font-weight: 400; font-size: clamp(34px, 4vw, 52px); line-height: 1.05">Lines left <span style="color: #F08A5D">for the next person.</span></h2>
+<div style="font-family: 'Reenie Beanie', cursive; font-size: 28px; color: #c98aa9">from our prose walls and guest books</div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 26px">
+<figure style="margin: 0; padding: 26px; background: #FFF0E6; color: #48102D; transform: rotate(-1.5deg)"><blockquote style="margin: 0; font-size: 18px">“The conversation after let me see a whole range of viewpoints that I wouldn't have thought about by myself.”</blockquote><figcaption style="margin-top: 12px; font-size: 14px; color: #8B3C6E">Participant at The Big Thing, after Empathy Creatures</figcaption></figure>
+<figure style="margin: 0; padding: 26px; background: #8B3C6E; color: #FFF0E6; transform: rotate(1deg)"><blockquote style="margin: 0; font-size: 18px">“…seeing familiar faces, connecting with people through a shared third thing, a microcommunity I did not expect to be a part of.”</blockquote><figcaption style="margin-top: 12px; font-size: 14px; color: #FFF0E6">Returning participant, Gray Area</figcaption></figure>
+<figure style="margin: 0; padding: 26px; background: #F7F3EC; color: #48102D; transform: rotate(-.5deg)"><blockquote style="margin: 0; font-size: 18px">“I really liked the ‘welcome back’ and the tea afterwards. It helped calm my nervous system.”</blockquote><figcaption style="margin-top: 12px; font-size: 14px; color: #8B3C6E">Participant, Diatribes at Gray Area</figcaption></figure>
+<figure style="margin: 0; padding: 26px; background: #F08A5D; color: #48102D; transform: rotate(1.5deg)"><blockquote style="margin: 0; font-size: 18px">“I think it's important that we trust teenagers to engage with work that is honest and complicated, and not always comfy.”</blockquote><figcaption style="margin-top: 12px; font-size: 14px">Staff member, BAVC Next Gen</figcaption></figure>
+<figure style="margin: 0; padding: 26px; background: #FFF0E6; color: #48102D; transform: rotate(-1deg)"><blockquote style="margin: 0; font-size: 18px">“It made yesterday's teen advisory board session the most interesting we've had.”</blockquote><figcaption style="margin-top: 12px; font-size: 14px; color: #8B3C6E">Teen Librarian, New Haven Public Library</figcaption></figure>
+<figure style="margin: 0; padding: 26px; background: #3a0d24; color: #FFF0E6; transform: rotate(.8deg)"><blockquote style="margin: 0; font-size: 18px">“Having a discussion made a huge difference. It helped validate my thoughts and feelings about the piece.”</blockquote><figcaption style="margin-top: 12px; font-size: 14px; color: #F08A5D">First-time attendee, Empathy Creatures</figcaption></figure>
+</div>
+</section>
+
+<section style="background: #F7F3EC; color: #48102D; padding: 80px max(5vw, 20px)">
+<div style="max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: 32px">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr)); gap: 20px 56px; align-items: end">
+<h2 style="margin: 0; font-family: Gloock, Georgia, serif; font-weight: 400; font-size: clamp(34px, 4vw, 52px); line-height: 1.05">What we've <span style="color: #8B3C6E">screened.</span></h2>
+<p style="margin: 0; max-width: 34em">A decade of independent immersive work that mostly went unseen after the festival circuit. Each film is licensed with the artist's consent, and artists are paid.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(250px, 100%), 1fr)); gap: 12px">
+<div style="display: flex; justify-content: space-between; gap: 12px; align-items: baseline; padding: 14px 18px; background: #fff; border-left: 2px dashed #c98aa9; border-right: 2px dashed #c98aa9"><span style="font-family: Gloock, Georgia, serif; font-size: 19px; line-height: 1.2">Namoo</span><span style="font-size: 13px; color: #8B3C6E; white-space: nowrap">Erick Oh · 2021</span></div>
+<div style="display: flex; justify-content: space-between; gap: 12px; align-items: baseline; padding: 14px 18px; background: #fff; border-left: 2px dashed #c98aa9; border-right: 2px dashed #c98aa9"><span style="font-family: Gloock, Georgia, serif; font-size: 19px; line-height: 1.2">All I Know About Teacher Li</span><span style="font-size: 13px; color: #8B3C6E; white-space: nowrap">Zhuzmo · 2024</span></div>
+<div style="display: flex; justify-content: space-between; gap: 12px; align-items: baseline; padding: 14px 18px; background: #fff; border-left: 2px dashed #c98aa9; border-right: 2px dashed #c98aa9"><span style="font-family: Gloock, Georgia, serif; font-size: 19px; line-height: 1.2">Goliath: Playing with Reality</span><span style="font-size: 13px; color: #8B3C6E; white-space: nowrap">2021</span></div>
+<div style="display: flex; justify-content: space-between; gap: 12px; align-items: baseline; padding: 14px 18px; background: #fff; border-left: 2px dashed #c98aa9; border-right: 2px dashed #c98aa9"><span style="font-family: Gloock, Georgia, serif; font-size: 19px; line-height: 1.2">Less than 5 Grams of Saffron</span><span style="font-size: 13px; color: #8B3C6E; white-space: nowrap">2025</span></div>
+<div style="display: flex; justify-content: space-between; gap: 12px; align-items: baseline; padding: 14px 18px; background: #fff; border-left: 2px dashed #c98aa9; border-right: 2px dashed #c98aa9"><span style="font-family: Gloock, Georgia, serif; font-size: 19px; line-height: 1.2">Cloud Breath</span><span style="font-size: 13px; color: #8B3C6E; white-space: nowrap">Victoria Scott · 2022</span></div>
+<div style="display: flex; justify-content: space-between; gap: 12px; align-items: baseline; padding: 14px 18px; background: #fff; border-left: 2px dashed #c98aa9; border-right: 2px dashed #c98aa9"><span style="font-family: Gloock, Georgia, serif; font-size: 19px; line-height: 1.2">Insider-Outsider</span><span style="font-size: 13px; color: #8B3C6E; white-space: nowrap">2025</span></div>
+<div style="display: flex; justify-content: space-between; gap: 12px; align-items: baseline; padding: 14px 18px; background: #fff; border-left: 2px dashed #c98aa9; border-right: 2px dashed #c98aa9"><span style="font-family: Gloock, Georgia, serif; font-size: 19px; line-height: 1.2">Notes on Blindness</span><span style="font-size: 13px; color: #8B3C6E; white-space: nowrap">2016</span></div>
+<div style="display: flex; justify-content: space-between; gap: 12px; align-items: baseline; padding: 14px 18px; background: #fff; border-left: 2px dashed #c98aa9; border-right: 2px dashed #c98aa9"><span style="font-family: Gloock, Georgia, serif; font-size: 19px; line-height: 1.2">Child of Empire</span><span style="font-size: 13px; color: #8B3C6E; white-space: nowrap">Project Dastaan · 2022</span></div>
+<div style="display: flex; justify-content: space-between; gap: 12px; align-items: baseline; padding: 14px 18px; background: #fff; border-left: 2px dashed #c98aa9; border-right: 2px dashed #c98aa9"><span style="font-family: Gloock, Georgia, serif; font-size: 19px; line-height: 1.2">Out of Nowhere</span><span style="font-size: 13px; color: #8B3C6E; white-space: nowrap">Hofmann Studio · 2025</span></div>
+<div style="display: flex; justify-content: space-between; gap: 12px; align-items: baseline; padding: 14px 18px; background: #fff; border-left: 2px dashed #c98aa9; border-right: 2px dashed #c98aa9"><span style="font-family: Gloock, Georgia, serif; font-size: 19px; line-height: 1.2">Flow</span><span style="font-size: 13px; color: #8B3C6E; white-space: nowrap">Adriaan Lokman · 2023</span></div>
+<div style="display: flex; justify-content: space-between; gap: 12px; align-items: baseline; padding: 14px 18px; background: #fff; border-left: 2px dashed #c98aa9; border-right: 2px dashed #c98aa9"><span style="font-family: Gloock, Georgia, serif; font-size: 19px; line-height: 1.2">Blind Vaysha</span><span style="font-size: 13px; color: #8B3C6E; white-space: nowrap">Theodore Ushev · 2017</span></div>
+<div style="display: flex; justify-content: space-between; gap: 12px; align-items: baseline; padding: 14px 18px; background: #fff; border-left: 2px dashed #c98aa9; border-right: 2px dashed #c98aa9"><span style="font-family: Gloock, Georgia, serif; font-size: 19px; line-height: 1.2">We Live Here</span><span style="font-size: 13px; color: #8B3C6E; white-space: nowrap">Rose Troche · 2020</span></div>
+<div style="display: flex; justify-content: space-between; gap: 12px; align-items: baseline; padding: 14px 18px; background: #fff; border-left: 2px dashed #c98aa9; border-right: 2px dashed #c98aa9"><span style="font-family: Gloock, Georgia, serif; font-size: 19px; line-height: 1.2">The Art of Change</span><span style="font-size: 13px; color: #8B3C6E; white-space: nowrap">2024</span></div>
+<div style="display: flex; justify-content: space-between; gap: 12px; align-items: baseline; padding: 14px 18px; background: #fff; border-left: 2px dashed #c98aa9; border-right: 2px dashed #c98aa9"><span style="font-family: Gloock, Georgia, serif; font-size: 19px; line-height: 1.2">Oto's Planet</span><span style="font-size: 13px; color: #8B3C6E; white-space: nowrap">Skill Lab · 2024</span></div>
+<div style="display: flex; justify-content: space-between; gap: 12px; align-items: baseline; padding: 14px 18px; background: #fff; border-left: 2px dashed #c98aa9; border-right: 2px dashed #c98aa9"><span style="font-family: Gloock, Georgia, serif; font-size: 19px; line-height: 1.2">Necuhtli</span><span style="font-size: 13px; color: #8B3C6E; white-space: nowrap">Maria de Jesus Mayo</span></div>
+<div style="display: flex; justify-content: space-between; gap: 12px; align-items: baseline; padding: 14px 18px; background: #fff; border-left: 2px dashed #c98aa9; border-right: 2px dashed #c98aa9"><span style="font-family: Gloock, Georgia, serif; font-size: 19px; line-height: 1.2">Empathy Creatures</span><span style="font-size: 13px; color: #8B3C6E; white-space: nowrap"></span></div>
+<div style="display: flex; justify-content: space-between; gap: 12px; align-items: baseline; padding: 14px 18px; background: #fff; border-left: 2px dashed #c98aa9; border-right: 2px dashed #c98aa9"><span style="font-family: Gloock, Georgia, serif; font-size: 19px; line-height: 1.2">Diatribes</span><span style="font-size: 13px; color: #8B3C6E; white-space: nowrap"></span></div>
+<div style="display: flex; justify-content: space-between; gap: 12px; align-items: baseline; padding: 14px 18px; background: #fff; border-left: 2px dashed #c98aa9; border-right: 2px dashed #c98aa9"><span style="font-family: Gloock, Georgia, serif; font-size: 19px; line-height: 1.2">Tales of Soda Island</span><span style="font-size: 13px; color: #8B3C6E; white-space: nowrap"></span></div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 14px 24px; align-items: center; padding-top: 8px">
+<span style="font-family: 'Reenie Beanie', cursive; font-size: 32px; line-height: 1; color: #8B3C6E">want your VR film workshopped with us?</span>
+<a class="btn" href="#doors" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; background: #48102D; color: #FFF0E6; border-radius: 999px; font-weight: 700; text-decoration: none; transition: transform .25s">Reach out!</a>
+</div>
+</div>
+</section>
+
+<section style="position: relative; isolation: isolate; overflow: hidden; background: #8B3C6E; padding: 80px max(5vw, 20px)">
+<div class="tx txc" aria-hidden="true"></div>
+<div style="max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: 36px">
+<h2 style="margin: 0; font-family: Gloock, Georgia, serif; font-weight: 400; font-size: clamp(32px, 3.6vw, 46px); line-height: 1.05">Every gathering opens <span style="color: #FFF0E6; font-style: italic">the same way.</span></h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 28px">
+<div><div style="font-family: Gloock, Georgia, serif; font-size: 26px; color: #FFF0E6">Connect</div><p style="margin: 8px 0 0; font-size: 15px">To a story, and to the world outside this room.</p></div>
+<div><div style="font-family: Gloock, Georgia, serif; font-size: 26px; color: #FFF0E6">Be honest about the tech</div><p style="margin: 8px 0 0; font-size: 15px">We don't pretend VR isn't weird, and we don't ignore the clunk.</p></div>
+<div><div style="font-family: Gloock, Georgia, serif; font-size: 26px; color: #FFF0E6">Care for each other</div><p style="margin: 8px 0 0; font-size: 15px">Help your partner in and out, wipe down your headset, help tidy.</p></div>
+<div><div style="font-family: Gloock, Georgia, serif; font-size: 26px; color: #FFF0E6">The unseen help</div><p style="margin: 8px 0 0; font-size: 15px">Small, uncredited care keeps the room going, and it's what we hope people carry out with them.</p></div>
+</div>
+</div>
+</section>
+
+<section id="learning" style="background: #F7F3EC; color: #48102D; padding: 96px max(5vw, 20px)">
+<div style="max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: 44px">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr)); gap: 24px 56px; align-items: end">
+<h2 style="margin: 0; font-family: Gloock, Georgia, serif; font-weight: 400; font-size: clamp(34px, 4vw, 52px); line-height: 1.05">We're still learning. <span style="color: #8B3C6E">Come learn with us.</span></h2>
+<p style="margin: 0; max-width: 34em">Immersive Story Club is a young practice, growing slowly and close to the ground. We came as learners and we're staying that way. We want to grow, and we're open to experiments, partnerships and learning opportunities, especially ones we haven't had the chance to try yet.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<div style="font-size: 13px; font-weight: 700; letter-spacing: .14em; color: #8B3C6E">EXPERIMENTS WE'D LOVE TO TRY</div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<div style="padding-bottom: 10px; border-bottom: 1px dashed #c98aa9"><strong style="font-weight: 700">Bigger rooms.</strong> We haven't yet had the chance to try the format with more than 15 people.</div>
+<div style="padding-bottom: 10px; border-bottom: 1px dashed #c98aa9"><strong style="font-weight: 700">Learning from people who hold rooms</strong>: art therapists, group facilitators, educators, recovery and camp leaders.</div>
+<div style="padding-bottom: 10px; border-bottom: 1px dashed #c98aa9"><strong style="font-weight: 700">A shared map</strong> of headsets sitting unused, and the older works they can still play.</div>
+<div style="padding-bottom: 10px; border-bottom: 1px dashed #c98aa9"><strong style="font-weight: 700">A US network of venues</strong> that share how they show immersive work, like Radius in the UK.</div>
+<div><strong style="font-weight: 700">Open mics and show-and-tells</strong> for immersive work in progress.</div>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px">
+<div style="font-size: 13px; font-weight: 700; letter-spacing: .14em; color: #8B3C6E">QUESTIONS WE'RE LEFT WITH</div>
+<div style="display: flex; flex-direction: column; gap: 10px; font-family: Gloock, Georgia, serif; font-size: 21px; line-height: 1.3">
+<div style="padding-bottom: 10px; border-bottom: 1px dashed #c98aa9">Arts, care and public spaces are all being squeezed. How do we make the case that people who hold rooms are an investment, not a cost?</div>
+<div style="padding-bottom: 10px; border-bottom: 1px dashed #c98aa9">Can the XR industry help pay for community programming, and not only products?</div>
+<div>How do we train facilitators so the practice spreads?</div>
+</div>
+</div>
+</div>
+<div style="position: relative; align-self: center; max-width: 640px; width: 100%; box-sizing: border-box; padding: 36px 32px 32px; background: #FFF0E6; text-align: center; transform: rotate(-1deg); box-shadow: 0 14px 34px rgba(72,16,45,.2); display: flex; flex-direction: column; align-items: center; gap: 14px">
+<div aria-hidden="true" style="position: absolute; top: -13px; left: 50%; width: 110px; height: 26px; margin-left: -55px; background: rgba(240,138,93,.55); transform: rotate(-3deg)"></div>
+<div style="font-family: 'Reenie Beanie', cursive; font-size: 40px; line-height: 1">have an idea or a recommendation?</div>
+<p style="margin: 0; max-width: 30em">A venue to try, a format to test, research to compare notes with, someone we should meet. We'd love to hear it.</p>
+<a class="btn" href="#" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 26px; background: #48102D; color: #FFF0E6; border-radius: 999px; font-weight: 700; text-decoration: none; transition: transform .25s">Please reach out</a>
+<div style="font-size: 14px; color: #8B3C6E">[contact email]</div>
+</div>
+</div>
+</section>
+
+<footer style="max-width: 1240px; margin: 0 auto; padding: 88px max(5vw, 20px) 56px; display: flex; flex-direction: column; gap: 48px">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr)); gap: 32px 56px; align-items: end">
+<p style="margin: 0; font-family: Gloock, Georgia, serif; font-size: clamp(34px, 4.4vw, 58px); line-height: 1.04">Immersive stories, <span style="color: #F08A5D">held in good company.</span></p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a class="btn" href="#" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; background: #F08A5D; color: #48102D; border-radius: 999px; font-weight: 700; text-decoration: none; transition: transform .25s">Bring ISC to your space</a>
+<a href="https://immersivestoryclub.substack.com" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border: 2px solid #FFF0E6; color: #FFF0E6; border-radius: 999px; font-weight: 700; text-decoration: none">Get the field notes</a>
+</div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); gap: 28px; padding-top: 32px; border-top: 1px solid rgba(255,240,230,.25); font-size: 15px">
+<div><div style="font-size: 12px; font-weight: 700; letter-spacing: .14em; color: #F08A5D; margin-bottom: 8px">SUPPORTED BY</div>Agog</div>
+<div><div style="font-size: 12px; font-weight: 700; letter-spacing: .14em; color: #F08A5D; margin-bottom: 8px">INCUBATED AT</div>Gray Area, San Francisco</div>
+<div><div style="font-size: 12px; font-weight: 700; letter-spacing: .14em; color: #F08A5D; margin-bottom: 8px">IN COMPANY WITH</div>National Digital Inclusion Alliance · Games for Change, XR for Change</div>
+<div><div style="font-size: 12px; font-weight: 700; letter-spacing: .14em; color: #F08A5D; margin-bottom: 8px">THE PEOPLE</div>Danielle Giroux · Ember Wheeler · Claudia Miranda</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 13px; color: #c98aa9"><span>© 2026 Immersive Story Club</span><span style="font-family: 'Reenie Beanie', cursive; font-size: 22px">growing slowly, like moss</span></div>
+</footer>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

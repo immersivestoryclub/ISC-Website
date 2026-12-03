@@ -1,0 +1,39 @@
+/* Immersive Story Club - prototype styles. Layout styles are inline in index.html; these are the shared classes, animations and textures. */
+body{margin:0;background:#48102D}
+.tx{position:absolute;inset:0;pointer-events:none;z-index:-1}
+.txa{background:url(assets/textures/paint-pink-stroke.jpg) 0 0/760px auto repeat;mix-blend-mode:soft-light;opacity:.55}
+.txb{background:url(assets/textures/paint-pink-drag.jpg) 380px 260px/980px auto repeat;mix-blend-mode:screen;opacity:.07;transform:scaleX(-1)}
+.txc{background:url(assets/textures/paint-colour-horizontal.jpg) center/cover no-repeat;opacity:.26}
+.txd{background:url(assets/textures/paint-colour-sweep.jpg) center/cover no-repeat;opacity:.24}
+.hs .txa{opacity:.4}.hs .txb{opacity:.05}
+a{color:#F08A5D}a:hover{color:#FFF0E6}
+.hs{transition:transform 1.5s cubic-bezier(.7,0,.2,1),opacity 1.2s ease .5s}
+.hs.up{transform:translateY(-104%) scale(1.06);opacity:0;pointer-events:none}
+.room{filter:blur(10px);transform:scale(1.04);transition:filter 1.3s ease .45s,transform 1.8s cubic-bezier(.2,.7,.2,1) .3s}
+.room.on{filter:none;transform:none}
+.lv{position:absolute;inset:0;width:100%;height:100%;animation:pan 9s ease-in-out infinite alternate}
+.lv-l{left:5%}.lv-r{left:-5%}
+.pb{border-radius:42% 58% 63% 37%/45% 40% 60% 55%;filter:url(#paint)}
+.p1{animation:sw1 5s ease-in-out infinite alternate}.p2{animation:sw2 6.5s ease-in-out infinite alternate}.p3{animation:sw3 7.5s ease-in-out infinite alternate}.p4{animation:sw4 5.5s ease-in-out infinite alternate}
+.paint{animation:spin 16s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes sw1{50%{transform:rotate(50deg) translate(14%,-6%) scale(1.1)}to{transform:rotate(95deg) translate(4%,14%);border-radius:60% 40% 35% 65%/55% 62% 38% 45%}}
+@keyframes sw2{50%{transform:rotate(-60deg) translate(-16%,8%) scale(.9)}to{transform:rotate(-120deg) translate(6%,-10%);border-radius:35% 65% 50% 50%/62% 38% 55% 45%}}
+@keyframes sw3{50%{transform:rotate(80deg) translate(12%,-14%) scale(1.3)}to{transform:rotate(150deg) translate(-10%,4%);border-radius:55% 45% 30% 70%/40% 60% 45% 55%}}
+@keyframes sw4{50%{transform:rotate(-45deg) translate(-12%,16%)}to{transform:rotate(-100deg) translate(10%,6%) scale(1.2);border-radius:48% 52% 66% 34%/58% 42% 50% 50%}}
+.drift{opacity:0}
+.dr{animation:dr 16s linear infinite}@keyframes dr{0%{transform:translateX(-90px);opacity:0}20%{opacity:.7}80%{opacity:.7}100%{transform:translateX(390px);opacity:0}}
+.dl{animation:dl 16s linear infinite}@keyframes dl{0%{transform:translateX(390px);opacity:0}20%{opacity:.7}80%{opacity:.7}100%{transform:translateX(-90px);opacity:0}}
+.bob{animation:bob 1.9s ease-in-out infinite alternate}@keyframes bob{to{transform:translateY(-5px) skewX(-3deg)}}
+.pr{transform:rotate(155deg) scaleX(-1);animation:spinr 20s linear infinite}@keyframes spinr{from{transform:rotate(155deg) scaleX(-1)}to{transform:rotate(-205deg) scaleX(-1)}}
+.pr .p1{animation:sw3 6s ease-in-out infinite alternate-reverse}.pr .p2{animation:sw1 4.5s ease-in-out infinite alternate}.pr .p3{animation:sw4 7s ease-in-out infinite alternate-reverse}.pr .p4{animation:sw2 5s ease-in-out infinite alternate}
+.iris{animation:peel 1s cubic-bezier(.6,0,.2,1)}
+@keyframes peel{from{clip-path:circle(0% at 100% 0%)}to{clip-path:circle(150% at 100% 0%)}}
+.door{box-shadow:8px 8px 0 #6b2350,16px 16px 0 #8B3C6E,24px 24px 0 rgba(240,138,93,.4);transition:transform .35s ease,box-shadow .35s ease,background .35s ease}
+.door:hover{transform:translate(-5px,-5px);box-shadow:12px 12px 0 #6b2350,24px 24px 0 #8B3C6E,36px 36px 0 rgba(240,138,93,.4)}
+.door.sel{background:#F08A5D !important;color:#48102D !important}
+.tab{transition:transform .25s ease}
+.tab:hover{transform:translateY(-3px)}
+.tab.sel{background:#FFF0E6 !important;color:#48102D !important;transform:translateY(-6px)}
+.btn:hover{transform:rotate(-1deg) translateY(-2px)}
+@media (max-width:700px){.hs{justify-content:flex-start !important;padding-top:56px !important}}
+@media (prefers-reduced-motion:reduce){.hs,.room,.pb,.paint,.iris,.door,.tab,.drift,.bob{animation:none;transition:none}.drift{opacity:.5}}
