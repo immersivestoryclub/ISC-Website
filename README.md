@@ -110,23 +110,26 @@ Everything is turned off under `prefers-reduced-motion`. Please keep that in the
 
 ## Links
 
+All contact buttons open an email to **immersivestoryclubs@gmail.com** with the subject shown below.
+
+
 | Button | Goes to | Status |
 |---|---|---|
 | See upcoming gatherings | https://luma.com/user/XRstoryclub | done |
 | Join the Discord | https://discord.gg/Vf5vA4pXS | done. Check that the invite is set to never expire |
 | Field notes (nav, learnings, footer) | immersivestoryclub.substack.com | **guessed address. Confirm the real Substack URL** |
-| Bring ISC to your space (Host, footer) | `#` | **needs a contact email or form** |
-| Pilot your work with us | `#` | **needs a contact email or form** |
-| Talk with us about support | `#` | **needs a contact email or form** |
-| Please reach out, plus "[contact email]" | `#` | **needs a contact email or form** |
-| Reach out! (under the film list) | scrolls to the doors | point it at the contact form once there is one |
+| Bring ISC to your space (Host, footer) | email: "Hosting Immersive Story Club" | done |
+| Pilot your work with us | email: "Piloting my VR work with ISC" | done |
+| Talk with us about support | email: "Supporting ISC" | done |
+| Please reach out, plus the address shown under it | email: "An idea for ISC" | done |
+| Reach out! (under the film list) | email: "Workshopping my VR film with ISC" | done |
 
 ---
 
 ## Before launch
 
 - [ ] Real Substack URL
-- [ ] Contact email or form for the buttons listed above
+- [x] Contact email for the buttons (immersivestoryclubs@gmail.com)
 - [ ] Discord invite set to never expire
 - [ ] Permission to quote each participant publicly (all quotes are anonymous, but check)
 - [ ] Photo permissions, especially families and children (Peabody atrium)
