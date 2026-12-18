@@ -47,3 +47,9 @@ a{color:#F08A5D}a:hover{color:#FFF0E6}
   .ph2{width:76% !important;margin:30px 0 0 auto}
   .note{position:relative !important;bottom:auto !important;margin-top:28px;width:max-content;max-width:100%;transform:rotate(-3deg) !important}
 }
+
+/* Door panels: room above when we glide to them, and a Close button */
+[data-panel]{position:relative;scroll-margin-top:24px}
+.door{scroll-margin-top:16px}
+.panel-close{position:absolute;top:14px;right:14px;min-height:44px;padding:0 16px;border:2px solid #48102D;border-radius:999px;background:#FFF0E6;color:#48102D;font:inherit;font-size:14px;font-weight:700;cursor:pointer;z-index:2}
+.panel-close:hover,.panel-close:focus-visible{background:#48102D;color:#FFF0E6}

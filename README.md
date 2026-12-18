@@ -100,7 +100,7 @@ The layers sit behind the content using `isolation: isolate` on the section and 
 
    The right lens is deliberately different: mirrored, rotated, with offset timings. "Lift the headset" adds `.up` to `#hs` (the overlay slides up and fades) and `.on` to `#room` (the room comes from blurred into focus). "Put the headset back on" reverses it.
 
-2. **Four doors (Come / Host / Pilot / Support).** Clicking a door marks it `.sel` and shows its `[data-panel]`. The panel opens with the `.iris` animation, a circle peeling open from the top-right corner. Clicking the same door again closes it.
+2. **Four doors (Come / Host / Pilot / Support).** Clicking a door marks it `.sel`, shows its `[data-panel]` (with the `.iris` peel animation) and glides the page to it. On one-column (phone) layouts the panel is moved to sit directly under the tapped door, and moved back below the doors if the screen widens. Each panel gets a **Close** button (added by the script) that folds it away and glides back to its door. Clicking the same door again also closes it.
 
 3. **Research drawers.** The tabs swap which index cards show. All the theory content is in the `THEORY` object at the top of section 3 in `script.js`, so edit it there.
 

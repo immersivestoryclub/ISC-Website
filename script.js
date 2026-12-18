@@ -13,17 +13,72 @@
     hs.classList.remove('up'); room.classList.remove('on'); putOn.hidden = true;
   });
 
-  // 2. Four doors: clicking one peels its panel open; clicking again closes it
-  const doors = document.querySelectorAll('.door');
-  const panels = document.querySelectorAll('[data-panel]');
+  // 2. Four doors: clicking one peels its panel open and glides to it; clicking again
+  //    (or its Close button) folds it away. On one-column (phone) layouts the panel
+  //    opens directly under the door that was tapped.
+  const doors = [...document.querySelectorAll('.door')];
+  const panels = [...document.querySelectorAll('[data-panel]')];
   const noDoor = document.getElementById('noDoor');
-  doors.forEach((d) => d.addEventListener('click', () => {
-    const k = d.dataset.door;
-    const opening = !d.classList.contains('sel');
-    doors.forEach((x) => { x.classList.toggle('sel', opening && x === d); x.setAttribute('aria-expanded', String(opening && x === d)); });
-    panels.forEach((p) => { p.hidden = !(opening && p.dataset.panel === k); });
-    noDoor.hidden = opening;
-  }));
+  const grid = doors[0].parentElement;
+  const calm = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const oneColumn = () => getComputedStyle(grid).gridTemplateColumns.split(' ').length === 1;
+  const glide = (el) => requestAnimationFrame(() => el.scrollIntoView({ behavior: calm.matches ? 'auto' : 'smooth', block: 'start' }));
+
+  const ordered = ['come', 'host', 'pilot', 'support'].map((k) => panels.find((x) => x.dataset.panel === k));
+  const place = (panel, door) => {
+    if (oneColumn() && door) {           // phone: right under the tapped door, full width
+      panel.style.gridColumn = '1 / -1';
+      door.after(panel);
+    } else {                              // wider: all panels back below the doors, in order
+      panels.forEach((x) => { x.style.gridColumn = ''; });
+      noDoor.after(...ordered);
+    }
+  };
+
+  const close = (door) => {
+    doors.forEach((x) => { x.classList.remove('sel'); x.setAttribute('aria-expanded', 'false'); });
+    panels.forEach((p) => { p.hidden = true; });
+    noDoor.hidden = false;
+    if (door) { door.focus({ preventScroll: true }); glide(door); }
+  };
+
+  const open = (door) => {
+    const k = door.dataset.door;
+    doors.forEach((x) => { const on = x === door; x.classList.toggle('sel', on); x.setAttribute('aria-expanded', String(on)); });
+    panels.forEach((p) => {
+      const on = p.dataset.panel === k;
+      if (on) place(p, door);
+      p.hidden = !on;
+    });
+    noDoor.hidden = true;
+    const panel = panels.find((p) => p.dataset.panel === k);
+    // phones: keep the tapped door in view with its panel; wider screens: go to the panel
+    glide(oneColumn() ? door : panel);
+  };
+
+  doors.forEach((d) => d.addEventListener('click', () => (d.classList.contains('sel') ? close(d) : open(d))));
+
+  // a Close button in every panel
+  panels.forEach((p) => {
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'panel-close';
+    btn.textContent = 'Close';
+    btn.setAttribute('aria-label', 'Close this section and go back to the doors');
+    btn.addEventListener('click', () => close(doors.find((d) => d.dataset.door === p.dataset.panel)));
+    p.appendChild(btn);
+  });
+
+  // if the screen is rotated or resized while a panel is open, move it to the right place
+  let lastOne = oneColumn();
+  window.addEventListener('resize', () => {
+    const now = oneColumn();
+    if (now === lastOne) return;
+    lastOne = now;
+    const openPanel = panels.find((p) => !p.hidden);
+    const door = openPanel && doors.find((d) => d.dataset.door === openPanel.dataset.panel);
+    panels.forEach((p) => place(p, now && p === openPanel ? door : null));
+  });
 
   // 3. Research card catalogue: drawer tabs swap the index cards
   const THEORY = {
