@@ -37,3 +37,13 @@ a{color:#F08A5D}a:hover{color:#FFF0E6}
 .btn:hover{transform:rotate(-1deg) translateY(-2px)}
 @media (max-width:700px){.hs{justify-content:flex-start !important;padding-top:56px !important}}
 @media (prefers-reduced-motion:reduce){.hs,.room,.pb,.paint,.iris,.door,.tab,.drift,.bob{animation:none;transition:none}.drift{opacity:.5}}
+
+/* Hero photos: when their column is narrow (phones, and the two-column hero around 1000px),
+   stack the prints and the handwritten note instead of pinning them, so nothing overlaps. */
+.collage{container-type:inline-size}
+@container (max-width:560px){
+  .ph1,.ph2{position:relative !important;left:auto !important;right:auto !important;top:auto !important;box-sizing:border-box}
+  .ph1{width:86% !important}
+  .ph2{width:76% !important;margin:30px 0 0 auto}
+  .note{position:relative !important;bottom:auto !important;margin-top:28px;width:max-content;max-width:100%;transform:rotate(-3deg) !important}
+}
